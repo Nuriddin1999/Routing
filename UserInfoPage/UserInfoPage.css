@@ -1,0 +1,16 @@
+.userInfoPage {
+  color: darkcyan;
+}
+
+.user-info {
+  border-bottom: 2px dashed darkcyan;
+  margin-bottom: 20px;
+}
+
+.playlistName a {
+  color: cornflowerblue;
+}
+
+.playlistName a:hover {
+  color: rgb(72, 111, 184);
+}

@@ -1,0 +1,14 @@
+.playlists {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.playlists ul li a {
+	color: cornflowerblue;
+	cursor: pointer;
+}
+
+.playlists a:hover {
+	color: rgb(72, 111, 184);
+}
